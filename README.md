@@ -12,8 +12,6 @@ I am a Computer Science student at Sabanci University. I focus on the intersecti
 
 ### 💻 Engineering Portfolio
 
-### 💻 Engineering Portfolio
-
 | Domain | Project | Tech Stack |
 | :--- | :--- | :--- |
 | **Security** | 🕵️‍♂️ [**Steganography Forensics Tool**](https://github.com/CanYuzbey/Cpp-Steganography-Visualizer) <br> *LSB image steganography engine with differential contrast mapping for forensic visual analysis.* | ![C++](https://img.shields.io/badge/-C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Forensics](https://img.shields.io/badge/-Forensics-red?style=flat-square) |
