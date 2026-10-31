@@ -1,26 +1,15 @@
-### Hi, I'm Can. 👋
+# Can Yüzbey
 
-I am a Computer Science student at Sabanci University. I focus on the intersection of **Systems Engineering** and **Data Science**. My goal is to build efficient software, whether that means optimizing memory in C++ or deriving insights from complex datasets in Python.
+I am a Computer Science and Engineering student at Sabancı University and an AI Research Intern at Vivax. I work on Python tools for data validation and research evaluation in brain-computer interface and healthcare information retrieval projects. I also build audio and visual software in Python and C++.
 
-- 🔭 **Current Focus:** Real-time audio processing (Embedded Systems) and Environmental Analytics (Data Science).
-- 🛠️ **Technical Stack:**
-  - **Systems:** C++ (STL, Memory Management), Verilog.
-  - **Data & AI:** Python (Pandas, Scikit-Learn), Signal Processing.
-- 📍 **Location:** Istanbul, Turkey
+## Selected public work
 
----
+- [Music-Reactive Lighting](https://github.com/CanYuzbey/music-reactive-lighting) — a Python desktop project that maps audio features to color output, with smoothing and onset-aware transitions.
+- [C++ Audio Bitcrusher](https://github.com/CanYuzbey/Cpp-Audio-Bitcrusher) — a WAV-processing tool with adjustable quantization and sample-and-hold reduction; the repository includes before-and-after audio samples.
+- [1% Social](https://github.com/CanYuzbey/one-percent-social) — a React Native, Expo, and Supabase mobile prototype built around battery-gated posting. Real-device beta testing remains to be completed.
 
-### 💻 Engineering Portfolio
+## Current research project
 
-| Domain | Project | Tech Stack |
-| :--- | :--- | :--- |
-| **Security** | 🕵️‍♂️ [**Steganography Forensics Tool**](https://github.com/CanYuzbey/Cpp-Steganography-Visualizer) <br> *LSB image steganography engine with differential contrast mapping for forensic visual analysis.* | ![C++](https://img.shields.io/badge/-C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Forensics](https://img.shields.io/badge/-Forensics-red?style=flat-square) |
-| **System** | ⚡ [**C++ Audio Bitcrusher**](https://github.com/CanYuzbey/Cpp-Audio-Bitcrusher) <br> *Raw binary WAV parser and DSP quantization tool built with C++ STL.* | ![C++](https://img.shields.io/badge/-C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Make](https://img.shields.io/badge/-Make-orange?style=flat-square) |
-| **Embedded** | 🎵 [**Music-Reactive Lighting**](https://github.com/CanYuzbey/music-reactive-lighting) <br> *Real-time psychoacoustic analysis system for ambient lighting control.* | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Signal Processing](https://img.shields.io/badge/-DSP-gray?style=flat-square) |
-| **Data** | 📊 [**Air Pollution Correlation**](https://github.com/CanYuzbey/US-Air-Pollution-Lung-Cancer-Correlation) <br> *Statistical analysis of environmental health factors using EPA data.* | ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+TasteData is a three-person interdisciplinary project exploring how food-related measurements and confirmed culinary context could inform music generation. We are planning a synthetic-data-to-audio prototype. The project has been accepted for presentation at WorldCUR 2027 in Dubai, and our team received funding to attend.
 
----
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=CanYuzbey&show_icons=true&theme=default&hide_border=true&hide_title=true&count_private=true" height="130" alt="stats graph" />
-</div>
+[LinkedIn](https://www.linkedin.com/in/can-y%C3%BCzbey-8a487b380/)
