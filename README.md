@@ -4,7 +4,7 @@ Computer Science and Engineering student at Sabancı University (expected gradua
 
 ## Sound, music and interaction
 
-- **[Music-Reactive Lighting](https://github.com/CanYuzbey/music-reactive-lighting)**: Python desktop prototype that maps live or recorded audio to an on-screen color visualizer, using harmonic–percussive separation, key estimation and heuristic valence/arousal mapping, with smoothing for steadier transitions. Physical lighting output is not implemented yet.
+- **Music-Reactive Lighting** (repository private while it is being redesigned): A Python prototype that maps live or recorded audio features to an on-screen color visualizer. I am reworking its design and evaluation before releasing it again.
 - **[C++ Audio Bitcrusher](https://github.com/CanYuzbey/Cpp-Audio-Bitcrusher)**: Command-line WAV effect with integer quantization and sample-and-hold processing; the repository includes before-and-after audio samples.
 - **Emotional Gravity** (VA 325, private course repository): Research and prototypes for an expressive digital musical instrument.
 
